@@ -83,7 +83,7 @@ export default function Hero() {
                 View My Work
               </a>
               <a
-                href="/finalised resume.pdf"
+                href="/new cv .pdf"
                 download
                 className="px-6 sm:px-8 py-3 bg-white text-slate-900 rounded-lg font-semibold hover:bg-gray-200 transition-colors duration-150 shadow-lg text-center"
               >
